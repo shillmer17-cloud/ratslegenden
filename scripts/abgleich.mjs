@@ -21,6 +21,7 @@ import os from "node:os";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { holeCovers } from "./video-cover.mjs";
+import { holeYoutube } from "./youtube.mjs";
 
 const WEB = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const HEUTE = path.join(os.homedir(), "Desktop", "Heute hochladen");
@@ -176,8 +177,9 @@ async function main() {
   // 5. Prüfen, committen, pushen
   // Vorschaubilder für die Video-Karten auf der Website (img/videos/<id>.webp)
   const neueCovers = await holeCovers(news, videos, log);
+  const youtubeNeu = await holeYoutube(log); // YouTube-Videos der Website (data/youtube.json, img/youtube)
   const nachher = JSON.stringify(news, null, 2);
-  const geaendert = nachher !== vorher || dreh !== drehVorher || neueCovers.length > 0;
+  const geaendert = nachher !== vorher || dreh !== drehVorher || neueCovers.length > 0 || youtubeNeu;
   if (geaendert) {
     fs.writeFileSync(NEWS, nachher + "\n");
     if (dreh !== drehVorher) fs.writeFileSync(DREH, dreh);
@@ -191,7 +193,7 @@ async function main() {
       log(OHNE_PUSH ? "Geändert (ohne Push, Testlauf)." : "Geändert, aber nicht gepusht (git pull fehlgeschlagen) – nächster Lauf versucht es erneut.");
     } else {
       try {
-        git("add", "data/news.json", "DREHLISTE.md", "img/videos");
+        git("add", "data/news.json", "DREHLISTE.md", "img/videos", "data/youtube.json", "img/youtube");
         git("commit", "-m", `Videos abgeglichen ${berlin()}`, "-m", "Automatischer Abgleich: Heute hochladen + TikTok (scripts/abgleich.mjs)");
         git("push", "--quiet");
         log("Website aktualisiert (Commit + Push).");

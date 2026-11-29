@@ -177,6 +177,18 @@ a.vid:hover{background:var(--btn-hi)}
 .news-msg a{color:var(--gild);font-weight:700;overflow-wrap:anywhere}
 .news-msg{margin:0;padding:20px;background:var(--panel);border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
 
+/* YouTube-Videos: Vorschaubild von unserem Server, YouTube wird erst beim Klick geladen */
+.yt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.yt-grid.shorts{grid-template-columns:repeat(6,1fr)}
+.yt{margin:0;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.yt .clip-screen{aspect-ratio:16/9;border:0;border-radius:0}
+.shorts .yt .clip-screen{aspect-ratio:9/16}
+.yt figcaption{padding:10px 12px 12px;font-weight:700;font-size:.92rem;line-height:1.35;overflow-wrap:anywhere}
+.yt figcaption small{display:block;margin-top:4px;font-weight:400;color:var(--muted)}
+.shorts .yt figcaption{font-size:.8rem}
+.yt-sub{margin:28px 0 14px;font-size:1.15rem}
+.yt-grid[hidden],.yt-sub[hidden]{display:none}
+
 /* Stream-Plan */
 .band{position:relative;background-color:rgba(24,19,19,.78);background-image:linear-gradient(180deg,rgba(24,19,19,.4),rgba(20,15,15,.85));border-block:1px solid var(--line);backdrop-filter:blur(2px)}
 .band.lattice{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 2 54 28 28 54 2 28Z' fill='none' stroke='%23e3b25a' stroke-opacity='.06'/%3E%3Ccircle cx='28' cy='28' r='1.4' fill='%23e3b25a' fill-opacity='.10'/%3E%3C/svg%3E"),linear-gradient(180deg,rgba(24,19,19,.4),rgba(20,15,15,.85))}
@@ -194,6 +206,7 @@ a.vid:hover{background:var(--btn-hi)}
 .day.off b{color:var(--muted);font-weight:400}
 .day.cancel b{color:#ff8a8e;font-weight:700;text-decoration:none}
 .day.cancel span{text-decoration:line-through}
+.day em{display:block;margin-top:6px;font:700 .72rem var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--gild)}
 .pause-note{margin:18px 0 0;padding:14px 16px;max-width:62ch;border:1px solid var(--gold-dim);border-left:4px solid var(--gold);border-radius:10px;background:rgba(190,25,32,.12);color:var(--text)}
 .pause-note b{display:block;font-family:var(--display);margin-bottom:4px;color:#ff8a8e}
 .pill.pause{background:rgba(227,178,90,.12);color:var(--gild)}
@@ -273,6 +286,8 @@ footer a:hover{color:var(--text)}
   .stream-top img{max-width:260px;justify-self:center}
   .partners,.statrow{grid-template-columns:repeat(2,1fr)}
   .specs{grid-template-columns:repeat(2,1fr)}
+  .yt-grid{grid-template-columns:repeat(2,1fr)}
+  .yt-grid.shorts{grid-template-columns:repeat(3,1fr)}
   .socials{grid-template-columns:repeat(2,1fr)}
   .plan{grid-template-columns:repeat(2,1fr)}
 }
@@ -285,6 +300,8 @@ footer a:hover{color:var(--text)}
   .date{border-right:0;border-bottom:1px solid var(--line);padding:0 0 6px;text-align:left;display:flex;gap:8px;align-items:baseline}
   .facts,.specs,.partners,.statrow,.features{grid-template-columns:1fr}
   section{padding:48px 0}
+  .yt-grid{grid-template-columns:1fr}
+  .yt-grid.shorts{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
@@ -300,6 +317,7 @@ footer a:hover{color:var(--text)}
       <ul>
         <li><a href="#start">Start</a></li>
         <li><a href="#news">News</a></li>
+        <li><a href="#videos">Videos</a></li>
         <li><a href="#stream">Stream</a></li>
         <li><a href="#gilde">Gilde</a></li>
         <li><a href="#addon">Addon</a></li>
@@ -357,6 +375,22 @@ footer a:hover{color:var(--text)}
     <div class="news" id="newsList"></div>
     <p class="news-more" id="newsMore" hidden></p>
     <p class="hint">Neue Meldungen kommen jeden Tag automatisch dazu, jeweils mit Link zur Quelle.</p>
+  </div>
+</section>
+
+<section id="videos" hidden>
+  <div class="wrap">
+    <div class="head-row">
+      <div>
+        <p class="eyebrow">YouTube</p>
+        <h2>Meine <span class="gold">Videos</span></h2>
+      </div>
+      <a class="btn" href="https://www.youtube.com/@sheeviltv" target="_blank" rel="noopener">Zum YouTube-Kanal</a>
+    </div>
+    <div class="yt-grid" id="ytVideos"></div>
+    <h3 class="yt-sub" id="ytShortsTitle">Shorts</h3>
+    <div class="yt-grid shorts" id="ytShorts"></div>
+    <p class="hint">Beim Abspielen wird YouTube geladen (<a href="datenschutz.html">Datenschutz</a>).</p>
   </div>
 </section>
 
@@ -530,9 +564,12 @@ var PLAN = {
 };
 /* Stream-Pause: zwischen from und until (je einschließlich) fallen alle Streams aus. Danach automatisch wieder normal.
    Für eine neue Pause einfach Daten und Text ändern; PAUSE = null schaltet sie ab. */
-var PAUSE = {from:"2026-11-23", until:"2026-11-29",
-  title:"Streams fallen diese Woche aus",
-  text:"Ich muss mich diese Woche auskurieren, deshalb gibt es bis Sonntag keine Streams. Sobald ich wieder fit bin, geht es weiter!"};
+var PAUSE = null;
+/* Vorbehalt: Hinweis ab sofort bis einschließlich until, die Streams bleiben im Plan stehen. Danach automatisch wieder normal.
+   VORBEHALT = null schaltet ihn ab. */
+var VORBEHALT = {until:"2026-12-06",
+  title:"Streams nächste Woche unter Vorbehalt",
+  text:"Vom 30.11. bis 6.12. stehen alle Streams unter Vorbehalt und können kurzfristig ausfallen. Schau vorher auf Twitch oder TikTok vorbei."};
 var DAYS = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 var ORDER = [1,2,3,4,5,6,0];
 var MON = ["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
@@ -580,11 +617,14 @@ window.addEventListener("resize",function(){if(NEWS.length)fitNewsWindow()});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(NEWS.length)fitNewsWindow()});
 /* TikTok-Video-ID aus dem Link (nur dann gibt es eine Video-Karte) */
 function ttId(u){var m=typeof u==="string"&&u.match(/^https:\/\/(?:www\.)?tiktok\.com\/@[\w.]+\/video\/(\d{15,25})/);return m?m[1]:""}
-/* Klick auf eine Video-Karte: erst jetzt wird der TikTok-Player geladen */
+/* Klick auf eine Video-Karte: erst jetzt wird der Player (TikTok oder YouTube) geladen */
 document.addEventListener("click",function(e){
   var b=e.target.closest&&e.target.closest(".clip-play"); if(!b) return;
   var f=document.createElement("iframe");
-  f.src="https://www.tiktok.com/player/v1/"+b.getAttribute("data-tt")+"?autoplay=1&music_info=0&description=0&rel=0";
+  var yt=b.getAttribute("data-yt");
+  f.src=yt?"https://www.youtube-nocookie.com/embed/"+yt+"?autoplay=1&rel=0"
+    :"https://www.tiktok.com/player/v1/"+b.getAttribute("data-tt")+"?autoplay=1&music_info=0&description=0&rel=0";
+  f.referrerPolicy="strict-origin-when-cross-origin";
   f.title=b.getAttribute("aria-label").replace(/^Video abspielen: /,"Video: ");
   f.allow="autoplay; encrypted-media; fullscreen; picture-in-picture";
   f.allowFullscreen=true;
@@ -634,15 +674,17 @@ function renderChips(){
 
 /* Streamplan und Status */
 function inPause(){var t=isoToday();return !!PAUSE && t>=PAUSE.from && t<=PAUSE.until}
+function unterVorbehalt(){return !!VORBEHALT && isoToday()<=VORBEHALT.until}
 function renderPlan(){
-  var td=new Date().getDay(), pause=inPause();
+  var td=new Date().getDay(), pause=inPause(), vb=!pause&&unterVorbehalt();
   var note=document.getElementById("pauseNote");
-  note.hidden=!pause;
-  if(pause){note.innerHTML='<b>'+esc(PAUSE.title)+'</b>'+esc(PAUSE.text)}
+  var hinweis=pause?PAUSE:vb?VORBEHALT:null;
+  note.hidden=!hinweis;
+  if(hinweis){note.innerHTML='<b>'+esc(hinweis.title)+'</b>'+esc(hinweis.text)}
   document.getElementById("plan").innerHTML=ORDER.map(function(d){
     var p=PLAN[d];
     if(pause && !p.off) return '<div class="day off cancel'+(d===td?' now':'')+'"><h3>'+DAYS[d].slice(0,2)+(d===td?' · heute':'')+'</h3><b>Fällt aus</b><span>'+esc(p.label)+'</span></div>';
-    return '<div class="day'+(p.off?' off':'')+(d===td?' now':'')+'"><h3>'+DAYS[d].slice(0,2)+(d===td?' · heute':'')+'</h3><b>'+(p.off?p.t:p.label)+'</b>'+(p.off?'':'<span>'+esc(p.what)+'</span>')+'</div>';
+    return '<div class="day'+(p.off?' off':'')+(d===td?' now':'')+'"><h3>'+DAYS[d].slice(0,2)+(d===td?' · heute':'')+'</h3><b>'+(p.off?p.t:p.label)+'</b>'+(p.off?'':'<span>'+esc(p.what)+'</span>'+(vb?'<em>unter Vorbehalt</em>':''))+'</div>';
   }).join("");
 }
 function renderStatus(){
@@ -655,6 +697,14 @@ function renderStatus(){
     document.getElementById("todayLine").textContent="Kein Stream";
     document.getElementById("statusTitle").textContent=PAUSE.title;
     document.getElementById("statusText").textContent=PAUSE.text;
+    return;
+  }
+  if(unterVorbehalt()){
+    pill.className="pill pause";
+    document.getElementById("livetext").textContent="Unter Vorbehalt";
+    document.getElementById("todayLine").textContent=p.off?"Kein Stream":p.what+", "+p.label+" (unter Vorbehalt)";
+    document.getElementById("statusTitle").textContent=VORBEHALT.title;
+    document.getElementById("statusText").textContent=VORBEHALT.text;
     return;
   }
   var live=!p.off && mins>=m(p.s) && mins<m(p.e);
@@ -674,7 +724,27 @@ function renderStatus(){
     }
   }
 }
-loadNews();renderPlan();renderStatus();
+/* YouTube-Videos aus data/youtube.json (schreibt scripts/youtube.mjs alle 30 Minuten) */
+function ytCard(v){
+  var d=String(v.date).split("-");
+  return '<figure class="yt"><div class="clip-screen"><button class="clip-play" type="button" data-yt="'+v.id+'" aria-label="Video abspielen: '+esc(v.title)+'"><img src="img/youtube/'+v.id+'.webp" alt="" loading="lazy" onerror="this.remove()"></button></div><figcaption>'+esc(v.title)+'<small>'+esc(d[2]+"."+d[1]+"."+d[0])+'</small></figcaption></figure>';
+}
+function loadVideos(){
+  fetch("data/youtube.json",{cache:"no-cache"})
+    .then(function(r){if(!r.ok) throw new Error("HTTP "+r.status);return r.json()})
+    .then(function(data){
+      function ok(l){return (Array.isArray(l)?l:[]).filter(function(v){return v&&/^[\w-]{11}$/.test(v.id)&&v.title})}
+      var lang=ok(data.videos), kurz=ok(data.shorts);
+      if(!lang.length&&!kurz.length) return;
+      document.getElementById("ytVideos").innerHTML=lang.map(ytCard).join("");
+      document.getElementById("ytVideos").hidden=!lang.length;
+      document.getElementById("ytShorts").innerHTML=kurz.map(ytCard).join("");
+      document.getElementById("ytShorts").hidden=document.getElementById("ytShortsTitle").hidden=!kurz.length;
+      document.getElementById("videos").hidden=false;
+    })
+    .catch(function(){});
+}
+loadNews();loadVideos();renderPlan();renderStatus();
 </script>
 <script>
 /* Aufsteigende Glut im Hintergrund. Bei "Bewegung reduzieren" aus; pausiert, wenn der Tab nicht sichtbar ist. */
