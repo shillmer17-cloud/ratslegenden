@@ -7,7 +7,7 @@
     },
     {
       "id": "ga_Qac-gwQI",
-      "title": "WoW Forever: Onyxia-Zugang für Allianz & Horde – alle Quests mit Karten",
+      "title": "WoW Forever: Ohne dieses Amulett kommst du nicht zu Onyxia (Allianz & Horde)",
       "date": "2026-11-29"
     },
     {
@@ -22,6 +22,11 @@
     }
   ],
   "shorts": [
+    {
+      "id": "_Vl5T8xase4",
+      "title": "Onyxias Hort – Euer Zugang",
+      "date": "2026-11-29"
+    },
     {
       "id": "DsyrjhWJfuI",
       "title": "Düsterbruch – Volle Tributtruhe",
@@ -46,11 +51,6 @@
       "id": "yLFSOhGpTzg",
       "title": "Forever Suite – Neue Reiteransicht",
       "date": "2026-11-28"
-    },
-    {
-      "id": "-ncoxcNRo0E",
-      "title": "Questliste aufräumen – Jetzt ohne Questie",
-      "date": "2026-11-27"
     }
   ]
 }
