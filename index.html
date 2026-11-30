@@ -178,16 +178,19 @@ a.vid:hover{background:var(--btn-hi)}
 .news-msg{margin:0;padding:20px;background:var(--panel);border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
 
 /* YouTube-Videos: Vorschaubild von unserem Server, YouTube wird erst beim Klick geladen */
-.yt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.yt-grid.shorts{grid-template-columns:repeat(6,1fr)}
-.yt{margin:0;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.yt-row{--yt-h:clamp(180px,48vw,240px);display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:var(--gild-dim) transparent}
+.yt-nav{display:flex;justify-content:flex-end;gap:8px;margin-bottom:12px}
+.yt-nav[hidden]{display:none}
+.yt-nav button{width:44px;height:38px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--gild);font-size:1.5rem;line-height:1;cursor:pointer}
+.yt-nav button:hover:enabled{border-color:var(--gild-dim)}
+.yt-nav button:disabled{opacity:.35;cursor:default}
+.yt{flex:0 0 auto;width:calc(var(--yt-h)*16/9);scroll-snap-align:start;margin:0;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .yt .clip-screen{aspect-ratio:16/9;border:0;border-radius:0}
-.shorts .yt .clip-screen{aspect-ratio:9/16}
+.yt.short{width:calc(var(--yt-h)*9/16)}
+.yt.short .clip-screen{aspect-ratio:9/16}
 .yt figcaption{padding:10px 12px 12px;font-weight:700;font-size:.92rem;line-height:1.35;overflow-wrap:anywhere}
 .yt figcaption small{display:block;margin-top:4px;font-weight:400;color:var(--muted)}
-.shorts .yt figcaption{font-size:.8rem}
-.yt-sub{margin:28px 0 14px;font-size:1.15rem}
-.yt-grid[hidden],.yt-sub[hidden]{display:none}
+.yt.short figcaption{font-size:.8rem;padding:8px 9px 10px}
 
 /* Stream-Plan */
 .band{position:relative;background-color:rgba(24,19,19,.78);background-image:linear-gradient(180deg,rgba(24,19,19,.4),rgba(20,15,15,.85));border-block:1px solid var(--line);backdrop-filter:blur(2px)}
@@ -286,8 +289,6 @@ footer a:hover{color:var(--text)}
   .stream-top img{max-width:260px;justify-self:center}
   .partners,.statrow{grid-template-columns:repeat(2,1fr)}
   .specs{grid-template-columns:repeat(2,1fr)}
-  .yt-grid{grid-template-columns:repeat(2,1fr)}
-  .yt-grid.shorts{grid-template-columns:repeat(3,1fr)}
   .socials{grid-template-columns:repeat(2,1fr)}
   .plan{grid-template-columns:repeat(2,1fr)}
 }
@@ -300,8 +301,6 @@ footer a:hover{color:var(--text)}
   .date{border-right:0;border-bottom:1px solid var(--line);padding:0 0 6px;text-align:left;display:flex;gap:8px;align-items:baseline}
   .facts,.specs,.partners,.statrow,.features{grid-template-columns:1fr}
   section{padding:48px 0}
-  .yt-grid{grid-template-columns:1fr}
-  .yt-grid.shorts{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
@@ -387,9 +386,8 @@ footer a:hover{color:var(--text)}
       </div>
       <a class="btn" href="https://www.youtube.com/@sheeviltv" target="_blank" rel="noopener">Zum YouTube-Kanal</a>
     </div>
-    <div class="yt-grid" id="ytVideos"></div>
-    <h3 class="yt-sub" id="ytShortsTitle">Shorts</h3>
-    <div class="yt-grid shorts" id="ytShorts"></div>
+    <div class="yt-nav" id="ytNav" hidden><button type="button" id="ytPrev" aria-label="Videos nach links scrollen">&#8249;</button><button type="button" id="ytNext" aria-label="Videos nach rechts scrollen">&#8250;</button></div>
+    <div class="yt-row" id="ytRow"></div>
     <p class="hint">Beim Abspielen wird YouTube geladen (<a href="datenschutz.html">Datenschutz</a>).</p>
   </div>
 </section>
@@ -732,23 +730,34 @@ function renderStatus(){
 /* YouTube-Videos aus data/youtube.json (schreibt scripts/youtube.mjs alle 30 Minuten) */
 function ytCard(v){
   var d=String(v.date).split("-");
-  return '<figure class="yt"><div class="clip-screen"><button class="clip-play" type="button" data-yt="'+v.id+'" aria-label="Video abspielen: '+esc(v.title)+'"><img src="img/youtube/'+v.id+'.webp" alt="" loading="lazy" onerror="this.remove()"></button></div><figcaption>'+esc(v.title)+'<small>'+esc(d[2]+"."+d[1]+"."+d[0])+'</small></figcaption></figure>';
+  return '<figure class="yt'+(v.short?' short':'')+'"><div class="clip-screen"><button class="clip-play" type="button" data-yt="'+v.id+'" aria-label="Video abspielen: '+esc(v.title)+'"><img src="img/youtube/'+v.id+'.webp" alt="" loading="lazy" onerror="this.remove()"></button></div><figcaption>'+esc(v.title)+'<small>'+(v.short?'Short · ':'')+esc(d[2]+"."+d[1]+"."+d[0])+'</small></figcaption></figure>';
 }
+/* Pfeile: nur zeigen, wenn nicht alles in die Reihe passt; am Anfang/Ende ausgrauen */
+function ytArrows(){
+  var r=document.getElementById("ytRow"), max=r.scrollWidth-r.clientWidth;
+  document.getElementById("ytNav").hidden=max<=4;
+  document.getElementById("ytPrev").disabled=r.scrollLeft<=4;
+  document.getElementById("ytNext").disabled=r.scrollLeft>=max-4;
+}
+function ytScroll(richtung){var r=document.getElementById("ytRow");r.scrollBy({left:richtung*r.clientWidth*.8,behavior:"smooth"})}
 function loadVideos(){
   fetch("data/youtube.json",{cache:"no-cache"})
     .then(function(r){if(!r.ok) throw new Error("HTTP "+r.status);return r.json()})
     .then(function(data){
-      function ok(l){return (Array.isArray(l)?l:[]).filter(function(v){return v&&/^[\w-]{11}$/.test(v.id)&&v.title})}
-      var lang=ok(data.videos), kurz=ok(data.shorts);
-      if(!lang.length&&!kurz.length) return;
-      document.getElementById("ytVideos").innerHTML=lang.map(ytCard).join("");
-      document.getElementById("ytVideos").hidden=!lang.length;
-      document.getElementById("ytShorts").innerHTML=kurz.map(ytCard).join("");
-      document.getElementById("ytShorts").hidden=document.getElementById("ytShortsTitle").hidden=!kurz.length;
+      function ok(l,kurz){return (Array.isArray(l)?l:[]).filter(function(v){return v&&/^[\w-]{11}$/.test(v.id)&&v.title}).map(function(v){return {id:v.id,title:v.title,date:v.date,short:kurz}})}
+      /* Videos und Shorts gemeinsam in einer Reihe, neueste links */
+      var alle=ok(data.videos,false).concat(ok(data.shorts,true)).sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0});
+      if(!alle.length) return;
+      document.getElementById("ytRow").innerHTML=alle.map(ytCard).join("");
       document.getElementById("videos").hidden=false;
+      ytArrows();
     })
     .catch(function(){});
 }
+document.getElementById("ytRow").addEventListener("scroll",ytArrows,{passive:true});
+document.getElementById("ytPrev").addEventListener("click",function(){ytScroll(-1)});
+document.getElementById("ytNext").addEventListener("click",function(){ytScroll(1)});
+window.addEventListener("resize",ytArrows);
 loadNews();loadVideos();renderPlan();renderStatus();
 </script>
 <script>
