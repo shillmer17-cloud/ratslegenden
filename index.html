@@ -564,7 +564,9 @@ var PLAN = {
 };
 /* Stream-Pause: zwischen from und until (je einschließlich) fallen alle Streams aus. Danach automatisch wieder normal.
    Für eine neue Pause einfach Daten und Text ändern; PAUSE = null schaltet sie ab. */
-var PAUSE = null;
+var PAUSE = {from:"2026-11-30",until:"2026-11-30",
+  title:"Heute kein Stream",
+  text:"Am Montag, 30.11., bin ich nicht live. Die übrigen Streams bis 6.12. stehen weiter unter Vorbehalt. Schau vorher auf Twitch oder TikTok vorbei."};
 /* Vorbehalt: Hinweis ab sofort bis einschließlich until, die Streams bleiben im Plan stehen. Danach automatisch wieder normal.
    VORBEHALT = null schaltet ihn ab. */
 var VORBEHALT = {until:"2026-12-06",
@@ -673,17 +675,20 @@ function renderChips(){
 }
 
 /* Streamplan und Status */
-function inPause(){var t=isoToday();return !!PAUSE && t>=PAUSE.from && t<=PAUSE.until}
+function isoDate(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function inPause(t){t=t||isoToday();return !!PAUSE && t>=PAUSE.from && t<=PAUSE.until}
+/* Datum eines Wochentags in der laufenden Woche (Montag bis Sonntag) */
+function dateInWeek(d){var x=new Date();x.setDate(x.getDate()+(d+6)%7-(x.getDay()+6)%7);return isoDate(x)}
 function unterVorbehalt(){return !!VORBEHALT && isoToday()<=VORBEHALT.until}
 function renderPlan(){
-  var td=new Date().getDay(), pause=inPause(), vb=!pause&&unterVorbehalt();
+  var td=new Date().getDay(), pause=inPause(), vb=unterVorbehalt();
   var note=document.getElementById("pauseNote");
   var hinweis=pause?PAUSE:vb?VORBEHALT:null;
   note.hidden=!hinweis;
   if(hinweis){note.innerHTML='<b>'+esc(hinweis.title)+'</b>'+esc(hinweis.text)}
   document.getElementById("plan").innerHTML=ORDER.map(function(d){
     var p=PLAN[d];
-    if(pause && !p.off) return '<div class="day off cancel'+(d===td?' now':'')+'"><h3>'+DAYS[d].slice(0,2)+(d===td?' · heute':'')+'</h3><b>Fällt aus</b><span>'+esc(p.label)+'</span></div>';
+    if(!p.off && inPause(dateInWeek(d))) return '<div class="day off cancel'+(d===td?' now':'')+'"><h3>'+DAYS[d].slice(0,2)+(d===td?' · heute':'')+'</h3><b>Fällt aus</b><span>'+esc(p.label)+'</span></div>';
     return '<div class="day'+(p.off?' off':'')+(d===td?' now':'')+'"><h3>'+DAYS[d].slice(0,2)+(d===td?' · heute':'')+'</h3><b>'+(p.off?p.t:p.label)+'</b>'+(p.off?'':'<span>'+esc(p.what)+'</span>'+(vb?'<em>unter Vorbehalt</em>':''))+'</div>';
   }).join("");
 }
