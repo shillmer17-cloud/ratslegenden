@@ -212,12 +212,7 @@ async function main() {
         if ((m && (m[1] < heute || m[2] === "txt")) || (dir === HEUTE && f === "Status.txt")) { fs.rmSync(path.join(dir, f)); weg++; }
       }
     }
-    // YouTube: je Video ein Ordner "<Titel> - JJJJ-MM-TT", ebenfalls nur der aktuelle Tag
-    const youtube = path.join(HEUTE, "YouTube");
-    for (const f of fs.existsSync(youtube) ? fs.readdirSync(youtube) : []) {
-      const datum = f.match(/ - (\d{4}-\d{2}-\d{2})$/)?.[1];
-      if (datum && datum < heute) { fs.rmSync(path.join(youtube, f), { recursive: true }); weg++; }
-    }
+    // "Heute hochladen/YouTube" bleibt unangetastet (User 30.11.2026): dort löscht nur er selbst.
     if (weg) log(`Heute hochladen: ${weg} Dateien entfernt (von gestern/älter oder keine Videos).`);
     const zeilen = [`Stand: ${berlin()} (wird alle 30 Minuten aktualisiert)`, ""];
     const heutige = abgleich.reels.filter((r) => r.datum === heute);
