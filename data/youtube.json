@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "ZasZ-Anmqyc",
+      "title": "WoW Forever: Onyxia alle Phasen, Aufstellung & Feuerschutz",
+      "date": "2026-11-30"
+    },
+    {
       "id": "Xs4aciAax5Q",
       "title": "WoW Forever: Ich zeig dir die Addons, die wirklich was bringen",
       "date": "2026-11-30"
@@ -28,6 +33,11 @@
   ],
   "shorts": [
     {
+      "id": "Wapb7MfNUgc",
+      "title": "Dungeon Set – Jetzt aufwerten",
+      "date": "2026-11-30"
+    },
+    {
       "id": "ilWg1cU89Hw",
       "title": "Dungeon Münzen – Neue Ausrüstung",
       "date": "2026-11-30"
@@ -50,11 +60,6 @@
     {
       "id": "kAZAc94yZWI",
       "title": "Raidlogs verboten – Nur in China",
-      "date": "2026-11-29"
-    },
-    {
-      "id": "rw8CQJwbgGI",
-      "title": "Geheimnisse finden – Neues Addon",
       "date": "2026-11-29"
     }
   ]
