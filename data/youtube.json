@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "mzxxHv5ko6o",
+      "title": "WoW Forever Jäger Guide: Diese Fehler kosten dich massiv Schaden",
+      "date": "2026-12-02"
+    },
+    {
       "id": "ZasZ-Anmqyc",
       "title": "WoW Forever: Onyxia alle Phasen, Aufstellung & Feuerschutz",
       "date": "2026-11-30"
@@ -24,14 +29,14 @@
       "id": "QGCDd9iUxJU",
       "title": "Dungeons in WoW Forever: EP-Regeln, Stufen und Zugänge",
       "date": "2026-11-28"
-    },
-    {
-      "id": "Ko91r3drhsk",
-      "title": "WoW Forever News der Woche | 2026-11-16 bis 2026-11-22",
-      "date": "2026-11-27"
     }
   ],
   "shorts": [
+    {
+      "id": "5m6UJip1zV8",
+      "title": "Wiedergeburt – Fällt gerade aus",
+      "date": "2026-12-02"
+    },
     {
       "id": "cpdn2zEmfS8",
       "title": "Testserver da – Raids am 9 12",
@@ -56,11 +61,6 @@
       "id": "VwgiK2jhlQs",
       "title": "Neuer WoW Chef – Ion übernimmt",
       "date": "2026-12-01"
-    },
-    {
-      "id": "Wapb7MfNUgc",
-      "title": "Dungeon Set – Jetzt aufwerten",
-      "date": "2026-11-30"
     }
   ]
 }
