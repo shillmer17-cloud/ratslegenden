@@ -5,6 +5,49 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-02
+Stand: 2026-12-04
+
+---
+
+## 2026-12-04 · Patch · Hotfix 3. Dezember: Fixes für Paladin, Schurke und Hexer
+
+**Aufhänger:** „Es wurde wieder geschraubt, Leute!“
+
+- Vergeltungs-Paladin: „Eye for an Eye“ traf das aktuelle Ziel statt den Angreifer und löste auch bei kritischen HoT-Heilungen aus – beides behoben
+- „Sanctified Judgements“ gab mit „Benediction“ mehr Mana zurück als gedacht – behoben
+- Schurke: „Relentless Strikes“ zählte immer als 5/5; „Preparation“ setzt jetzt die Abklingzeiten von „Shank“ richtig zurück
+- Hexer: „Demonic Aegis“ ließ Dämonenhaut und Dämonenrüstung beim Betreten/Verlassen von Instanzen abfallen – behoben
+- Düsterbruch: Tributbuffs blieben nach dem Tod bestehen – behoben
+- Schlingendorntal-Angelwettbewerb: Tastyfish-Schwärme erscheinen nach der Siegerehrung bis zum Eventende weiter
+
+Quelle: https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/639885
+
+---
+
+## 2026-12-04 · Patch · Raid-Setboni überarbeitet: Hotfix für das erste Tier
+
+**Aufhänger:** „Eure Setboni waren nur Platzhalter!“
+
+- Hotfix auf den Live-Servern: einige Setboni des ersten Raid-Tiers geändert
+- Blizzard bestätigte Wowhead, dass die früheren Boni Platzhalter waren
+- Schutz-Krieger, 5er-Bonus: kürzere Abklingzeit für Schildwall (30 Sek.) und Last Stand (60 Sek.)
+- Jäger (Schaden), 3er-Bonus: Frost- und Eiskältefalle 3 Sek. kürzere Abklingzeit
+- Wächter-Druide, 3er-Bonus: „Rebirth“ in Bärengestalt wirkbar
+- Weitere Änderungen sind möglich
+
+Quelle: https://wowhead.com/forever/news/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier-384092
+
+---
+
+## 2026-12-04 · Forever · Erste Raids kommen nächste Woche: Podcast zur Vorbereitung
+
+**Aufhänger:** „Horde, nächste Woche wird geraidet!“
+
+- Die ersten Raids von WoW Forever kommen nächste Woche (Stand der Meldung: 4. Dezember)
+- Folge 9 des WoW-Forever-Podcasts dreht sich ums Raiden
+- Themen: Schwierigkeit, Spieltests und Inspiration
+- Auch die legendäre Waffe wird besprochen
+
+Quelle: https://www.wowhead.com/forever/news/wow-forever-podcast-episode-9-get-ready-for-raiding-384064
 
 ---
