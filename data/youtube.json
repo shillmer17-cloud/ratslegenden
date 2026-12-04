@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "2k8yCTKNJp8",
+      "title": "WoW Forever: Raids öffnen, Gegner hauen härter zu – das hast du diese Woche verpasst",
+      "date": "2026-12-04"
+    },
+    {
       "id": "mzxxHv5ko6o",
       "title": "WoW Forever Jäger Guide: Diese Fehler kosten dich massiv Schaden",
       "date": "2026-12-02"
@@ -24,14 +29,14 @@
       "id": "ga_Qac-gwQI",
       "title": "WoW Forever: Ohne dieses Amulett kommst du nicht zu Onyxia (Allianz & Horde)",
       "date": "2026-11-29"
-    },
-    {
-      "id": "QGCDd9iUxJU",
-      "title": "Dungeons in WoW Forever: EP-Regeln, Stufen und Zugänge",
-      "date": "2026-11-28"
     }
   ],
   "shorts": [
+    {
+      "id": "Bpla7jnlMlI",
+      "title": "Leveln zu fünft – Quests zählen voll",
+      "date": "2026-12-04"
+    },
     {
       "id": "HrKYj575umc",
       "title": "Schlachtzüge – Uhrzeit steht fest",
@@ -55,11 +60,6 @@
     {
       "id": "cpdn2zEmfS8",
       "title": "Testserver da – Raids am 9 12",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "9q9mKqfW-w4",
-      "title": "Schneller leveln – Streit um Dungeons",
       "date": "2026-12-02"
     }
   ]
