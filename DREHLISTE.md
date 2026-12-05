@@ -24,21 +24,6 @@ Quelle: https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-
 
 ---
 
-## 2026-12-05 · Patch · Klassen-Tuning vor den Raids: Schurken und Tanks im Fokus
-
-**Aufhänger:** „Kurz vor den Raids wird noch mal geschraubt!“
-
-- Tuning geht getrennt am 4. und am 7. Dezember live
-- Schurke: mehr Schaden u. a. bei „Eviscerate“ (+11 %) und „Deadly Poison“ (+35 %)
-- Schattenpriester: „Shadow Weaving“ 3 % statt 2 % pro Stapel
-- Schamane: Verstärkungen für Elementar und Verstärker, z. B. „Lightning Mastery“ mit 2 statt 3 Min. Abklingzeit
-- Paladin: „Righteous Fury“ 80 % statt 33 % Bedrohungsbonus; „Holy Shock“ +20 % Grundheilung
-- Druide: weniger Bedrohung bei „Maul“, „Lacerate“ und „Primal Bite“, dafür mehr Ausweichen und Rüstung durch Talente
-
-Quelle: https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971
-
----
-
 ## 2026-12-04 · Patch · Hotfix 3. Dezember: Fixes für Paladin, Schurke und Hexer
 
 **Aufhänger:** „Es wurde wieder geschraubt, Leute!“
