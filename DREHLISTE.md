@@ -5,7 +5,37 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-04
+Stand: 2026-12-05
+
+---
+
+## 2026-12-05 · Patch · Hotfix 4. Dezember: Jäger werden deutlich abgeschwächt
+
+**Aufhänger:** „Jäger, ihr müsst jetzt ganz stark sein!“
+
+- Hotfix vom 4. Dezember: Schaden aller Jäger-Spezialisierungen sinkt, laut Blizzard auch der PvP-Burst
+- „Arcane Shot“: rund 30 % weniger Schaden auf allen Rängen
+- „Strider Kick“ teilt sich jetzt die Abklingzeit mit „Aimed Shot“ und „Multi-Shot“
+- „Hunter's Mark“ (max. Rang): 90 statt 143 Distanzangriffskraft; „Trueshot Aura“: 90 statt 100
+- „Lone Wolf“: ohne Begleiter 15 % statt 20 % Schadensbonus
+- „Volley“ hat jetzt 30 Sek. Abklingzeit; „Summon Hawk“ rund 25 % weniger Schaden
+
+Quelle: https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-december-4-2026
+
+---
+
+## 2026-12-05 · Patch · Klassen-Tuning vor den Raids: Schurken und Tanks im Fokus
+
+**Aufhänger:** „Kurz vor den Raids wird noch mal geschraubt!“
+
+- Tuning geht getrennt am 4. und am 7. Dezember live
+- Schurke: mehr Schaden u. a. bei „Eviscerate“ (+11 %) und „Deadly Poison“ (+35 %)
+- Schattenpriester: „Shadow Weaving“ 3 % statt 2 % pro Stapel
+- Schamane: Verstärkungen für Elementar und Verstärker, z. B. „Lightning Mastery“ mit 2 statt 3 Min. Abklingzeit
+- Paladin: „Righteous Fury“ 80 % statt 33 % Bedrohungsbonus; „Holy Shock“ +20 % Grundheilung
+- Druide: weniger Bedrohung bei „Maul“, „Lacerate“ und „Primal Bite“, dafür mehr Ausweichen und Rüstung durch Talente
+
+Quelle: https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971
 
 ---
 
