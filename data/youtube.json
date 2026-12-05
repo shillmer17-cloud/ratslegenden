@@ -33,6 +33,11 @@
   ],
   "shorts": [
     {
+      "id": "ggImmCThcm4",
+      "title": "Gestorben – Holt eure Leiche",
+      "date": "2026-12-05"
+    },
+    {
       "id": "UA-0rR5FR-E",
       "title": "Boss Warnungen – Bereit für den Raid",
       "date": "2026-12-05"
@@ -55,11 +60,6 @@
     {
       "id": "f4NyPaiFaQU",
       "title": "Erste Hilfe – Verbände heilen mehr",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "ACC5KHGm_9M",
-      "title": "Streit um Hotfix – Zu schwer",
       "date": "2026-12-03"
     }
   ]
