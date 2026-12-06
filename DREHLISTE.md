@@ -5,7 +5,7 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-05
+Stand: 2026-12-06
 
 ---
 
@@ -36,21 +36,6 @@ Quelle: https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-
 - Schlingendorntal-Angelwettbewerb: Tastyfish-Schwärme erscheinen nach der Siegerehrung bis zum Eventende weiter
 
 Quelle: https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/639885
-
----
-
-## 2026-12-04 · Patch · Raid-Setboni überarbeitet: Hotfix für das erste Tier
-
-**Aufhänger:** „Eure Setboni waren nur Platzhalter!“
-
-- Hotfix auf den Live-Servern: einige Setboni des ersten Raid-Tiers geändert
-- Blizzard bestätigte Wowhead, dass die früheren Boni Platzhalter waren
-- Schutz-Krieger, 5er-Bonus: kürzere Abklingzeit für Schildwall (30 Sek.) und Last Stand (60 Sek.)
-- Jäger (Schaden), 3er-Bonus: Frost- und Eiskältefalle 3 Sek. kürzere Abklingzeit
-- Wächter-Druide, 3er-Bonus: „Rebirth“ in Bärengestalt wirkbar
-- Weitere Änderungen sind möglich
-
-Quelle: https://wowhead.com/forever/news/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier-384092
 
 ---
 
