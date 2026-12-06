@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "yumG6gBVYKo",
+      "title": "WoW Forever: Nur 1–2 Stunden am Tag? So levelst du trotzdem schnell",
+      "date": "2026-12-06"
+    },
+    {
       "id": "2k8yCTKNJp8",
       "title": "WoW Forever: Raids öffnen, Gegner hauen härter zu – das hast du diese Woche verpasst",
       "date": "2026-12-04"
@@ -23,11 +28,6 @@
     {
       "id": "ObtgxYcSu9w",
       "title": "WoW Forever Druide: Welche Skillung passt zu dir? Alle Gestalten & Rotationen",
-      "date": "2026-11-29"
-    },
-    {
-      "id": "ga_Qac-gwQI",
-      "title": "WoW Forever: Ohne dieses Amulett kommst du nicht zu Onyxia (Allianz & Horde)",
       "date": "2026-11-29"
     }
   ],
