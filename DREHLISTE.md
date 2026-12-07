@@ -5,7 +5,22 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-06
+Stand: 2026-12-07
+
+---
+
+## 2026-12-07 · Forever · Talent-Bug: Gestrichene Talente lassen sich aktivieren
+
+**Aufhänger:** „Es gibt Talente, die es eigentlich gar nicht mehr geben dürfte!“
+
+- Einige entfernte Talente stecken noch in den Spieldateien von WoW Forever und lassen sich aktivieren
+- Gezeigt in einem Video von „Dave on Dev“, berichtet von Wowhead
+- Beispiel: „Improved Serpent Sting“, ein gestrichenes Classic-Talent mit 5 Punkten; es kostet verfügbare Talentpunkte
+- Auch „Lightning Reflexes“ lässt sich ein zweites Mal aktivieren
+- Wowhead nennt das einen Bug und erwartet, dass Blizzard vor dem globalen Raidstart am 9. Dezember gegen Nutzer vorgeht
+- Fazit fürs Video: nicht nachmachen
+
+Quelle: https://www.wowhead.com/forever/news/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on-384119
 
 ---
 
