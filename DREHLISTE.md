@@ -53,16 +53,3 @@ Quelle: https://worldofwarcraft.blizzard.com/news/24315281/wow-forever-hotfixes-
 Quelle: https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/639885
 
 ---
-
-## 2026-12-04 · Forever · Erste Raids kommen nächste Woche: Podcast zur Vorbereitung
-
-**Aufhänger:** „Horde, nächste Woche wird geraidet!“
-
-- Die ersten Raids von WoW Forever kommen nächste Woche (Stand der Meldung: 4. Dezember)
-- Folge 9 des WoW-Forever-Podcasts dreht sich ums Raiden
-- Themen: Schwierigkeit, Spieltests und Inspiration
-- Auch die legendäre Waffe wird besprochen
-
-Quelle: https://www.wowhead.com/forever/news/wow-forever-podcast-episode-9-get-ready-for-raiding-384064
-
----
