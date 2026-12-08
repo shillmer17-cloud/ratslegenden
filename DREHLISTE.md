@@ -9,22 +9,6 @@ Stand: 2026-12-08
 
 ---
 
-## 2026-12-08 · Patch · Hotfix 7. Dezember: Klassen-Tuning ist da, Zahlen stehen fest
-
-**Aufhänger:** „Kurz vor den Raids wurde nochmal richtig geschraubt!“
-
-- Schurke: „Eviscerate“ +11 %, „Deadly Poison“ +35 %, „Instant Poison“ +20 %, „Garrote“ und „Rupture“ je +18 %
-- Paladin: Bedrohungsbonus von „Righteous Fury“ 80 statt 33 %; Schaden von „Seal of Fury“, „Judgement of Fury“ und „Holy Shield“ rund 18 % niedriger
-- Bär: „Thick Hide“ und „Natural Reaction“ stärker, aber weniger Bedrohung bei „Maul“ (1,2 statt 1,75)
-- Schattenpriester: „Shadow Weaving“ 3 statt 2 % Schattenschaden pro Stapel
-- Schamane: „Lightning Mastery“ nur noch 2 statt 3 Minuten Abklingzeit
-- Versehentlich verfügbare Priester- und Jäger-Talente sind gesperrt, Punkte werden erstattet
-- Dungeons: BoP-Beute nur noch für Spieler, die beim Bosskill dabei waren (auch Tributtruhe in Düsterbruch)
-
-Quelle: https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040
-
----
-
 ## 2026-12-08 · Forever · Neue Kurzgeschichte: „The Road to Eternity“
 
 **Aufhänger:** „Lust auf eine Geschichte vom Hyjal, bevor ihr ihn stürmt?“

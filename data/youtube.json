@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "jYznD2SK_mo",
+      "title": "WoW Forever: Raids öffnen Donnerstag – bist du bereit? Eine Tür bleibt zu",
+      "date": "2026-12-08"
+    },
+    {
       "id": "yumG6gBVYKo",
       "title": "WoW Forever: Nur 1–2 Stunden am Tag? So levelst du trotzdem schnell",
       "date": "2026-12-06"
@@ -24,14 +29,14 @@
       "id": "Xs4aciAax5Q",
       "title": "WoW Forever: Ich zeig dir die Addons, die wirklich was bringen",
       "date": "2026-11-30"
-    },
-    {
-      "id": "ObtgxYcSu9w",
-      "title": "WoW Forever Druide: Welche Skillung passt zu dir? Alle Gestalten & Rotationen",
-      "date": "2026-11-29"
     }
   ],
   "shorts": [
+    {
+      "id": "r6Q4cd3kP9E",
+      "title": "Hotfix 7  Dezember – Klassen Tuning ist da, Zahlen stehen fest",
+      "date": "2026-12-08"
+    },
     {
       "id": "x3ctUNurBhs",
       "title": "Geheimes Rätsel – Das rote Banner",
@@ -55,11 +60,6 @@
     {
       "id": "ggImmCThcm4",
       "title": "Gestorben – Holt eure Leiche",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "UA-0rR5FR-E",
-      "title": "Boss Warnungen – Bereit für den Raid",
       "date": "2026-12-05"
     }
   ]
