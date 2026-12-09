@@ -5,7 +5,22 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-08
+Stand: 2026-12-09
+
+---
+
+## 2026-12-09 · Patch · Hotfix 8. Dezember: Mehr Leben für Pets, Schriftstücke umgebaut
+
+**Aufhänger:** „Jäger und Hexer, eure Pets halten jetzt mehr aus – kurz vor den Raids!“
+
+- Jäger- und Hexer-Begleiter: 25 % mehr Grund-Gesundheit und Gesundheits-Skalierung, aber 20 % weniger Schaden durch automatische Angriffe
+- Jäger: Trefferchance des Pets richtet sich jetzt nach der Distanz-Trefferchance des Jägers; „Mend Pet“ heilt 25 % mehr
+- Hexer: „Health Funnel“ heilt 25 % mehr
+- Viele Heil- und Absorbtions-Gegenstände um 25 % verstärkt, z. B. Gesundheitssteine, „Ankh of Life“, „Talisman of Arathor“
+- Craftsman's Writs sind jetzt einmalige Quests statt Tagesquests, dafür mehr Ruf und Gold (Journeyman, Expert, Artisan)
+- Untote: „Touch of the Grave“ macht 4 % statt 5 % der max. Gesundheit als Schaden, heilt aber 25 % mehr
+
+Quelle: https://www.wowhead.com/forever/news/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8-384153
 
 ---
 
