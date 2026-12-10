@@ -5,7 +5,36 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-09
+Stand: 2026-12-10
+
+---
+
+## 2026-12-10 · Forever · World First im Hyjal: Horde-Gilde Vexillum legt alle 13 Bosse
+
+**Aufhänger:** „Lok'tar! Der erste Hyjal-Kill der Welt geht an die Horde!“
+
+- Gilde Vexillum (Horde, europäisches PvP-Regelset) holt den World First in Hyjal Summit
+- Hyjal Summit: 20er-Raid mit 13 Bossen
+- Numen und Progress (beide Allianz) lagen lange vorne, standen beim Bericht bei 12/13
+- Onyxia's Lair haben schon viele Gilden geschafft
+- Barrow Deeps noch nicht komplett: Eine Tür sperrt die letzten drei Bosse, bis der nötige Ruf erreicht ist
+
+Quelle: https://www.warcrafttavern.com/forever/news/vexillum-claims-world-first-hyjal-summit-in-wow-forever
+
+---
+
+## 2026-12-10 · Patch · Hotfix 9. Dezember: Weltbuffs jetzt in allen Hauptstädten
+
+**Aufhänger:** „Weltbuffs abholen? Das geht jetzt in jeder Hauptstadt!“
+
+- Warchief's Blessing, Might of Stormwind und Rallying Cry of the Dragonslayer wirken in allen sechs Hauptstädten
+- Warchief's Blessing und Might of Stormwind wirken nicht mehr in Durotar, Brachland, Elwynn, Westfall und Rotkammgebirge
+- Die Decks vom Dunkelmond-Jahrmarkt funktionieren jetzt
+- Enchant Bracer – Lesser Deflection und Enchant Necklace – Deflection geben die vollen +5 Verteidigung (vorher +2)
+- Stratholme: Grand Crusader Dathrohan soll sich bei 40 % jetzt immer verwandeln
+- Mehrere Quest-Fixes, z. B. Twilight Artifact bei „Release Them“ viel schneller lootbar
+
+Quelle: https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040
 
 ---
 
