@@ -24,22 +24,6 @@ Quelle: https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11
 
 ---
 
-## 2026-12-12 · Patch · Hotfix 11. Dezember: Stärkere Schilde, Anara Chillwind entschärft
-
-**Aufhänger:** „Magier und Priester, eure Schilde halten wieder was aus!“
-
-- Ice Barrier, Mana Shield, Fire Ward und Frost Ward: untere Ränge stärker (8 bis 30 % mehr Grundwert)
-- Power Word: Shield: Ränge 1 bis 9 stärker (7 bis 30 %)
-- Drain Life der Hexer: Ränge 1 bis 5 stärker
-- Ziel laut Entwicklern: besseres Leveln, ohne Stufe-60-Charaktere stärker zu machen
-- Hyjal, Anara Chillwind: Singularity, Starfall und Lunar Venting je 35 % weniger Schaden, Singularity und Starfall nun widerstehbar
-- Lunar Mark seltener und nur noch auf 5 statt 6 Ziele
-- Winterspring: zwei Gegner direkt vor dem Eingang der Barrow Deeps entfernt
-
-Quelle: https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026
-
----
-
 ## 2026-12-10 · Forever · World First im Hyjal: Horde-Gilde Vexillum legt alle 13 Bosse
 
 **Aufhänger:** „Lok'tar! Der erste Hyjal-Kill der Welt geht an die Horde!“
