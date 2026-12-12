@@ -40,21 +40,6 @@ Quelle: https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-de
 
 ---
 
-## 2026-12-11 · Patch · Hotfix 10. Dezember: Hyjal und Barrow Deeps werden leichter
-
-**Aufhänger:** „Im Raid nur aufs Maul bekommen? Blizzard hat ein Einsehen!“
-
-- Hyjal Summit und Barrow Deeps: Nahkampfschaden aller Gegner 25 % niedriger
-- Viele Bosse mit weniger Leben, z. B. Chillhowl, Well of Sorrow, Bandalar, Ancient of Decay und Anara Chillwind je 20 % weniger
-- Entwickler: Die Schwierigkeit soll gleichmäßiger ansteigen, die ersten Bosse brauchten zu viel Heilung
-- Blackrock Spire: Rend Blackhand, Pyroguard Emberseer und Lord Valthalak sind jetzt Elite
-- Jäger: Explosive Trap trifft zuverlässig; Explosive und Frost Trap von mehreren Jägern gleichzeitig auf einem Ziel möglich
-- Warsongschlucht: 180 statt 80 Ehre fürs Erobern der Flagge
-
-Quelle: https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-10-2026
-
----
-
 ## 2026-12-10 · Forever · World First im Hyjal: Horde-Gilde Vexillum legt alle 13 Bosse
 
 **Aufhänger:** „Lok'tar! Der erste Hyjal-Kill der Welt geht an die Horde!“
