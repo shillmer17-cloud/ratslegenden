@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "qicGEyZlPak",
+      "title": "WoW Forever: 8 von 10 Gruppen wipen hier – so legst du die ersten 5 Bosse im Zehner-Raid",
+      "date": "2026-12-12"
+    },
+    {
       "id": "jYznD2SK_mo",
       "title": "WoW Forever: Raids öffnen Donnerstag – bist du bereit? Eine Tür bleibt zu",
       "date": "2026-12-08"
@@ -24,14 +29,14 @@
       "id": "ZasZ-Anmqyc",
       "title": "WoW Forever: Onyxia alle Phasen, Aufstellung & Feuerschutz",
       "date": "2026-11-30"
-    },
-    {
-      "id": "Xs4aciAax5Q",
-      "title": "WoW Forever: Ich zeig dir die Addons, die wirklich was bringen",
-      "date": "2026-11-30"
     }
   ],
   "shorts": [
+    {
+      "id": "wkr9fdyzxjc",
+      "title": "Eulenstatuette – Nicht verkaufen",
+      "date": "2026-12-12"
+    },
     {
       "id": "D83edNuGam8",
       "title": "Geheimquest – Versteckter Umhang",
@@ -55,11 +60,6 @@
     {
       "id": "x3ctUNurBhs",
       "title": "Geheimes Rätsel – Das rote Banner",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "BqhD3OmlrGo",
-      "title": "Erste Raids kommen nächste Woche",
       "date": "2026-12-07"
     }
   ]
