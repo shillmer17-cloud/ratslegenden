@@ -5,7 +5,38 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-11
+Stand: 2026-12-12
+
+---
+
+## 2026-12-12 · Patch · Raid-Verbrauchsgüter: Elixiere halten länger und werden günstiger
+
+**Aufhänger:** „Raiden leert euch die Taschen? Das wird jetzt billiger!“
+
+- Alle Attributs-Elixiere mit 30 Minuten Dauer halten jetzt 1 Stunde
+- Winterfall Firewater und Distilled Firewater: 30 statt 20 Minuten
+- Fläschchen billiger, z. B. Flask of the Titans: 20 statt 30 Gromsblood und 6 statt 10 Stonescale Oil
+- Viele weitere Elixiere und Tränke brauchen weniger Zutaten, z. B. Major Mana Potion
+- Damaged Undermine Supply Crate: deutlich mehr Material, vor allem Raidkräuter, neu auch Dark Rune und Death Lotus
+- Entzaubern hergestellter Raid-Gegenstände gibt keine Malleable Essence of Nature mehr
+
+Quelle: https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/1
+
+---
+
+## 2026-12-12 · Patch · Hotfix 11. Dezember: Stärkere Schilde, Anara Chillwind entschärft
+
+**Aufhänger:** „Magier und Priester, eure Schilde halten wieder was aus!“
+
+- Ice Barrier, Mana Shield, Fire Ward und Frost Ward: untere Ränge stärker (8 bis 30 % mehr Grundwert)
+- Power Word: Shield: Ränge 1 bis 9 stärker (7 bis 30 %)
+- Drain Life der Hexer: Ränge 1 bis 5 stärker
+- Ziel laut Entwicklern: besseres Leveln, ohne Stufe-60-Charaktere stärker zu machen
+- Hyjal, Anara Chillwind: Singularity, Starfall und Lunar Venting je 35 % weniger Schaden, Singularity und Starfall nun widerstehbar
+- Lunar Mark seltener und nur noch auf 5 statt 6 Ziele
+- Winterspring: zwei Gegner direkt vor dem Eingang der Barrow Deeps entfernt
+
+Quelle: https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026
 
 ---
 
