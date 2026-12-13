@@ -683,7 +683,7 @@ function renderChips(){
 /* Streamplan und Status */
 function isoDate(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 /* Feste Stream-Pausen (von, bis). Auf der Seite steht nur "Kein Stream", nie ein Grund. */
-var FERIEN=[["2026-12-23","2027-01-09"],["2027-02-01","2027-02-02"],["2027-03-22","2027-04-03"],["2027-05-06","2027-05-07"],["2027-05-17","2027-05-18"],["2027-07-08","2027-08-18"],["2027-10-16","2027-10-30"],["2027-12-23","2028-01-08"]];
+var FERIEN=[["2026-12-23","2027-01-05"],["2027-03-22","2027-03-26"],["2027-03-29","2027-03-29"],["2027-05-06","2027-05-07"],["2027-05-17","2027-05-18"],["2027-05-21","2027-05-21"],["2027-07-15","2027-07-16"],["2027-07-19","2027-08-06"],["2027-10-25","2027-10-26"],["2027-12-23","2028-01-04"]];
 function dm(t){var a=t.split("-");return +a[2]+"."+(+a[1])+"."}
 function ferienAt(t){for(var i=0;i<FERIEN.length;i++){var f=FERIEN[i];if(t>=f[0]&&t<=f[1])return {from:f[0],until:f[1],title:"Kein Stream",text:"Vom "+dm(f[0])+" bis "+dm(f[1])+" fällt der Stream aus. Danach geht es wie gewohnt weiter."}}return null}
 function curPause(t){t=t||isoToday();return (PAUSE&&t>=PAUSE.from&&t<=PAUSE.until)?PAUSE:ferienAt(t)}
