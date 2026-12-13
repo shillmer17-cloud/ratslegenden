@@ -682,14 +682,19 @@ function renderChips(){
 
 /* Streamplan und Status */
 function isoDate(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
-function inPause(t){t=t||isoToday();return !!PAUSE && t>=PAUSE.from && t<=PAUSE.until}
+/* Schulferien Niedersachsen (Kultusministerium): in den Ferien wird nicht gestreamt. */
+var FERIEN=[["2026-12-23","2027-01-09","Weihnachtsferien"],["2027-02-01","2027-02-02","Halbjahresferien"],["2027-03-22","2027-04-03","Osterferien"],["2027-05-06","2027-05-07","Himmelfahrt"],["2027-05-17","2027-05-18","Pfingsten"],["2027-07-08","2027-08-18","Sommerferien"],["2027-10-16","2027-10-30","Herbstferien"],["2027-12-23","2028-01-08","Weihnachtsferien"]];
+function dm(t){var a=t.split("-");return +a[2]+"."+(+a[1])+"."}
+function ferienAt(t){for(var i=0;i<FERIEN.length;i++){var f=FERIEN[i];if(t>=f[0]&&t<=f[1])return {from:f[0],until:f[1],title:f[2]+": kein Stream",text:"In den "+f[2]+" ("+dm(f[0])+" bis "+dm(f[1])+") bin ich nicht live. Danach geht es wie gewohnt weiter."}}return null}
+function curPause(t){t=t||isoToday();return (PAUSE&&t>=PAUSE.from&&t<=PAUSE.until)?PAUSE:ferienAt(t)}
+function inPause(t){return !!curPause(t)}
 /* Datum eines Wochentags in der laufenden Woche (Montag bis Sonntag) */
 function dateInWeek(d){var x=new Date();x.setDate(x.getDate()+(d+6)%7-(x.getDay()+6)%7);return isoDate(x)}
 function unterVorbehalt(){return !!VORBEHALT && isoToday()<=VORBEHALT.until}
 function renderPlan(){
   var td=new Date().getDay(), pause=inPause(), vb=unterVorbehalt();
   var note=document.getElementById("pauseNote");
-  var hinweis=pause?PAUSE:vb?VORBEHALT:null;
+  var hinweis=pause?curPause():vb?VORBEHALT:null;
   note.hidden=!hinweis;
   if(hinweis){note.innerHTML='<b>'+esc(hinweis.title)+'</b>'+esc(hinweis.text)}
   document.getElementById("plan").innerHTML=ORDER.map(function(d){
@@ -706,8 +711,8 @@ function renderStatus(){
     pill.className="pill pause";
     document.getElementById("livetext").textContent="Stream-Pause";
     document.getElementById("todayLine").textContent="Kein Stream";
-    document.getElementById("statusTitle").textContent=PAUSE.title;
-    document.getElementById("statusText").textContent=PAUSE.text;
+    document.getElementById("statusTitle").textContent=curPause().title;
+    document.getElementById("statusText").textContent=curPause().text;
     return;
   }
   if(unterVorbehalt()){
@@ -728,6 +733,7 @@ function renderStatus(){
     for(var i=0;i<8;i++){
       var d=(td+i)%7, q=PLAN[d];
       if(q.off) continue;
+      var dd=new Date(); dd.setDate(dd.getDate()+i); if(inPause(isoDate(dd))) continue;
       if(i===0 && mins>=m(q.s)) continue;
       t.textContent="Nächster Stream";
       x.textContent=(i===0?"Heute":i===1?"Morgen":DAYS[d])+" ab "+q.s.replace(/^0/,"")+" Uhr: "+q.what;
