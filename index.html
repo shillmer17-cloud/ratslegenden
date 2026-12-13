@@ -572,7 +572,7 @@ var PLAN = {
    Für eine neue Pause einfach Daten und Text ändern; PAUSE = null schaltet sie ab. */
 var PAUSE = {from:"2026-12-21",until:"2026-12-22",
   title:"Kein Stream",
-  text:"Am 21. und 22.12. bin ich nicht live, danach beginnen die Weihnachtsferien. Ab Montag, 11.1., geht es wie gewohnt weiter."};
+  text:"Am 21. und 22.12. fällt der Stream aus. Danach geht es wie gewohnt weiter."};
 /* Vorbehalt: Hinweis ab sofort bis einschließlich until, die Streams bleiben im Plan stehen. Danach automatisch wieder normal.
    VORBEHALT = null schaltet ihn ab. */
 var VORBEHALT = {until:"2026-12-06",
@@ -682,10 +682,10 @@ function renderChips(){
 
 /* Streamplan und Status */
 function isoDate(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
-/* Schulferien Niedersachsen (Kultusministerium): in den Ferien wird nicht gestreamt. */
-var FERIEN=[["2026-12-23","2027-01-09","Weihnachtsferien"],["2027-02-01","2027-02-02","Halbjahresferien"],["2027-03-22","2027-04-03","Osterferien"],["2027-05-06","2027-05-07","Himmelfahrt"],["2027-05-17","2027-05-18","Pfingsten"],["2027-07-08","2027-08-18","Sommerferien"],["2027-10-16","2027-10-30","Herbstferien"],["2027-12-23","2028-01-08","Weihnachtsferien"]];
+/* Feste Stream-Pausen (von, bis). Auf der Seite steht nur "Kein Stream", nie ein Grund. */
+var FERIEN=[["2026-12-23","2027-01-09"],["2027-02-01","2027-02-02"],["2027-03-22","2027-04-03"],["2027-05-06","2027-05-07"],["2027-05-17","2027-05-18"],["2027-07-08","2027-08-18"],["2027-10-16","2027-10-30"],["2027-12-23","2028-01-08"]];
 function dm(t){var a=t.split("-");return +a[2]+"."+(+a[1])+"."}
-function ferienAt(t){for(var i=0;i<FERIEN.length;i++){var f=FERIEN[i];if(t>=f[0]&&t<=f[1])return {from:f[0],until:f[1],title:f[2]+": kein Stream",text:"In den "+f[2]+" ("+dm(f[0])+" bis "+dm(f[1])+") bin ich nicht live. Danach geht es wie gewohnt weiter."}}return null}
+function ferienAt(t){for(var i=0;i<FERIEN.length;i++){var f=FERIEN[i];if(t>=f[0]&&t<=f[1])return {from:f[0],until:f[1],title:"Kein Stream",text:"Vom "+dm(f[0])+" bis "+dm(f[1])+" fällt der Stream aus. Danach geht es wie gewohnt weiter."}}return null}
 function curPause(t){t=t||isoToday();return (PAUSE&&t>=PAUSE.from&&t<=PAUSE.until)?PAUSE:ferienAt(t)}
 function inPause(t){return !!curPause(t)}
 /* Datum eines Wochentags in der laufenden Woche (Montag bis Sonntag) */
