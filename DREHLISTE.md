@@ -5,7 +5,23 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-12
+Stand: 2026-12-13
+
+---
+
+## 2026-12-13 · Patch · Heiler-Tuning am 15. Dezember: Paladin, Priester und Schamane werden stärker
+
+**Aufhänger:** „Heiler, aufgepasst: Am Dienstag gibt's ordentlich mehr Heilung!“
+
+- Kommt mit der wöchentlichen Wartung am 15. Dezember; Ziel: drei Heilerklassen, die in Gruppeninhalten auf Maximalstufe zurückliegen
+- Paladin: „Holy Shock“ +100 % Grundheilung; „Oath of Light“ kostet kein Mana mehr und gibt mehr Bonus; „Illumination“ erstattet 70 % statt 50 % Mana
+- Priester: „Penance“ +100 % Grundheilung; „Soul Warding“ macht „Power Word: Shield“ 60 % statt 15 % billiger; „Power Infusion“ wirkt immer auch auf den Priester
+- Schamane: „Riptide“ 8 statt 12 Sek. Abklingzeit, tickt sofort beim Wirken; „Mana Tide Totem“ gibt 25 % mehr Mana
+- Krieger (eigener Beitrag): Arms-„Mortal Strike“ macht 150 % statt 100 % Waffenschaden; „Spearing Strike“ erzeugt jetzt 15 Wut statt sie zu kosten
+- Fury-Enrage überarbeitet, Protection-„Iron Will“ jetzt 3 Punkte für bis zu 15 % kürzere Furcht- und Betäubungseffekte
+- Blizzard bestätigt in den Hotfix-Notes, sobald die Änderungen live sind
+
+Quelle: https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984
 
 ---
 
