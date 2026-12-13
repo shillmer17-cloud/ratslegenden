@@ -406,7 +406,7 @@ footer a:hover{color:var(--text)}
       <div>
         <p class="eyebrow">Streamplan</p>
         <h2>Wann ich live bin</h2>
-        <p class="lead">Montag bis Freitag live, alle Zeiten in deutscher Zeit. Je nach Tag endet der Stream um 12 oder 14 Uhr.</p>
+        <p class="lead">Montag bis Freitag live, alle Zeiten in deutscher Zeit. Die genauen Zeiten stehen jede Woche hier im Plan.</p>
         <p class="lead">Live bin ich auf Twitch und auf TikTok. Schau vorbei und schreib in den Chat!</p>
         <p class="pause-note" id="pauseNote" hidden></p>
         <div class="btns"><a class="btn primary" href="https://www.twitch.tv/sheeviltv" target="_blank" rel="noopener">Auf Twitch zuschauen</a><a class="btn" href="https://www.tiktok.com/@sheeviltv" target="_blank" rel="noopener">Auf TikTok zuschauen</a></div>
@@ -769,7 +769,21 @@ function loadVideos(){
     })
     .catch(function(){});
 }
-loadNews();loadVideos();renderPlan();renderStatus();
+/* Wochenplan aus data/streamplan.json (kommt automatisch aus dem Tagesplan). Gilt von Sonntag vor woche_ab bis woche_bis, sonst bleibt PLAN. */
+function hm(t){return t.replace(/^0/,"")}
+function loadStreamplan(){
+  fetch("data/streamplan.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(w){
+    if(!w||!w.woche_ab||!w.tage)return;
+    var a=w.woche_ab.split("-"),start=new Date(+a[0],+a[1]-1,+a[2]-1),t=isoToday();
+    if(t<isoDate(start)||t>w.woche_bis)return;
+    [1,2,3,4,5,6,0].forEach(function(d){var x=w.tage[d];if(!x)return;
+      if(x.off)PLAN[d]={t:"Kein Stream",off:true};
+      else if(/^\d{1,2}:\d{2}$/.test(x.s)&&/^\d{1,2}:\d{2}$/.test(x.e))PLAN[d]={s:x.s.padStart(5,"0"),e:x.e.padStart(5,"0"),label:hm(x.s)+" bis "+hm(x.e)+" Uhr",what:x.what||"WoW Forever live"};
+    });
+    renderPlan();renderStatus();
+  }).catch(function(){});
+}
+loadNews();loadVideos();renderPlan();renderStatus();loadStreamplan();
 </script>
 <script>
 /* Aufsteigende Glut im Hintergrund. Bei "Bewegung reduzieren" aus; pausiert, wenn der Tab nicht sichtbar ist. */
