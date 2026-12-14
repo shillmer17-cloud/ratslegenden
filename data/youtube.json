@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "QX2cYsjnDD4",
+      "title": "WoW Forever Schamane Guide Deutsch: So heilst du im Raid nach dem Tuning",
+      "date": "2026-12-14"
+    },
+    {
       "id": "qicGEyZlPak",
       "title": "WoW Forever Zehner-Raid Guide Deutsch: So legst du die ersten 5 Bosse",
       "date": "2026-12-12"
@@ -24,11 +29,6 @@
       "id": "mzxxHv5ko6o",
       "title": "WoW Forever Jäger Guide: Diese Fehler kosten dich massiv Schaden",
       "date": "2026-12-02"
-    },
-    {
-      "id": "ZasZ-Anmqyc",
-      "title": "WoW Forever: Onyxia alle Phasen, Aufstellung & Feuerschutz",
-      "date": "2026-11-30"
     }
   ],
   "shorts": [
