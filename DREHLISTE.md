@@ -24,21 +24,6 @@ Quelle: https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december
 
 ---
 
-## 2026-12-12 · Patch · Raid-Verbrauchsgüter: Elixiere halten länger und werden günstiger
-
-**Aufhänger:** „Raiden leert euch die Taschen? Das wird jetzt billiger!“
-
-- Alle Attributs-Elixiere mit 30 Minuten Dauer halten jetzt 1 Stunde
-- Winterfall Firewater und Distilled Firewater: 30 statt 20 Minuten
-- Fläschchen billiger, z. B. Flask of the Titans: 20 statt 30 Gromsblood und 6 statt 10 Stonescale Oil
-- Viele weitere Elixiere und Tränke brauchen weniger Zutaten, z. B. Major Mana Potion
-- Damaged Undermine Supply Crate: deutlich mehr Material, vor allem Raidkräuter, neu auch Dark Rune und Death Lotus
-- Entzaubern hergestellter Raid-Gegenstände gibt keine Malleable Essence of Nature mehr
-
-Quelle: https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/1
-
----
-
 ## 2026-12-10 · Forever · World First im Hyjal: Horde-Gilde Vexillum legt alle 13 Bosse
 
 **Aufhänger:** „Lok'tar! Der erste Hyjal-Kill der Welt geht an die Horde!“
