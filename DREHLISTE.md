@@ -5,7 +5,22 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-13
+Stand: 2026-12-15
+
+---
+
+## 2026-12-15 · Patch · Hotfix 14. Dezember: Raid-Beute besser, Frostbolt-Anpassung für Magier
+
+**Aufhänger:** „Frisch aus dem Hotfix-Ofen: mehr Loot im Raid und Futter für Magier!“
+
+- Raid-Beute aus Barrow Deeps, Hyjal Summit und Onyxia's Lair wurde leicht verbessert (keine Zahlen genannt)
+- Hyjal Summit: Nahkampfstärke der Underdusk Frenzies deutlich gesenkt
+- Magier: Winter's Chill durch Frostbolt hängt jetzt von der Zauberzeit ab (1 Sek. mit Improved Frostbolt: 40 %, 1,5 Sek. ohne: 50 %)
+- Barrow Deeps, Well of Sorrow: Zauber waren nicht wirkbar, wenn Power Overwhelming und Clearcasting zugleich aktiv waren, jetzt behoben
+- Power Overwhelming lässt sich außerhalb von Raid-Instanzen nicht mehr nehmen
+- Stormwind: Quest „The True Masters“ bleibt während „The Great Masquerade“ länger verfügbar
+
+Quelle: https://www.wowhead.com/forever/news/patch-wow-forever-hotfixes-december-14-2026-384230
 
 ---
 
