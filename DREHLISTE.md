@@ -5,7 +5,22 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-15
+Stand: 2026-12-16
+
+---
+
+## 2026-12-16 · Patch · Hotfix 15. Dezember: Heiler-Tuning live, Barrow Deeps und Hyjal abgeschwächt
+
+**Aufhänger:** „Das Heiler-Tuning ist da – und die Dungeons werden gleich mit weichgekocht!“
+
+- Paladin: Holy Shock heilt im Grundwert +100 %, Oath of Light kostet kein Mana mehr
+- Priester: Penance heilt im Grundwert +100 %, Power Word: Shield profitiert von Power Infusion
+- Schamane: Riptide-Abklingzeit 8 statt 12 Sek., Mana Tide Totem +25 % Mana
+- Arms-Krieger: Mortal Strike 150 % Waffenschaden (vorher 100 %); Spearing Strike erzeugt jetzt 15 Wut
+- Barrow Deeps und Hyjal Summit: normale Gegner haben 15 % weniger Gesundheit, mehrere Bosse wurden abgeschwächt
+- Quest „The Wild King Must Die“ hat jetzt eine Belohnung; wer sie schon erledigt hat, holt sie bei Rix Xizzix in Booty Bay ab
+
+Quelle: https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-december-15-2026
 
 ---
 
