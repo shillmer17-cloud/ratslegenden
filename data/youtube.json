@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "P1mPP9fgMUY",
+      "title": "WoW Forever Priester Guide Deutsch: Mana leer? Diese 5 Fehler sind schuld",
+      "date": "2026-12-16"
+    },
+    {
       "id": "QX2cYsjnDD4",
       "title": "WoW Forever Schamane Guide Deutsch: So heilst du im Raid nach dem Tuning",
       "date": "2026-12-14"
@@ -24,11 +29,6 @@
       "id": "2k8yCTKNJp8",
       "title": "WoW Forever: Raids öffnen, Gegner hauen härter zu – das hast du diese Woche verpasst",
       "date": "2026-12-04"
-    },
-    {
-      "id": "mzxxHv5ko6o",
-      "title": "WoW Forever Jäger Guide: Diese Fehler kosten dich massiv Schaden",
-      "date": "2026-12-02"
     }
   ],
   "shorts": [
