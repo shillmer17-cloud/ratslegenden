@@ -9,6 +9,22 @@ Stand: 2026-12-16
 
 ---
 
+## 2026-12-16 · Forever · Blizzard gibt zu: Neue Raids zu schwer – fast alle Bosse werden abgeschwächt
+
+**Aufhänger:** „Blizzard sagt es selbst: Die neuen Raids waren zu hart – jetzt wird nachgeholfen!“
+
+- Blauer Forenpost von Kaivax im Namen des WoW-Forever-Teams
+- Hyjal Summit und Barrow Deeps waren zum Start zu schwer und beim Verbrauchsmaterial zu teuer; die Schwierigkeit hat laut Blizzard das Ziel verfehlt
+- Die Hotfixes seit letzter Woche reichten nicht für stetigen Fortschritt ohne massenhaft Verbrauchsgüter
+- Ab dem Tag nach dem Post: weniger Gesundheit und Schaden für fast alle Bosse in beiden Raids
+- Ausnahme: Umbrinoth, der kürzlich entdeckte optionale Boss, bleibt unverändert
+- Blizzard prüft gezielte Änderungen an der Verfügbarkeit von Verbrauchsgütern und Materialien (noch keine Details)
+- Mehr zu Plänen und Verbrauchsgütern soll es im WoW: Forever Podcast im Januar 2027 geben
+
+Quelle: https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302
+
+---
+
 ## 2026-12-16 · Patch · Hotfix 15. Dezember: Heiler-Tuning live, Barrow Deeps und Hyjal abgeschwächt
 
 **Aufhänger:** „Das Heiler-Tuning ist da – und die Dungeons werden gleich mit weichgekocht!“
