@@ -5,7 +5,35 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-16
+Stand: 2026-12-17
+
+---
+
+## 2026-12-17 · Forever · Hardcore: 12 neue Legacy-Erfolge, fünf davon als Solo-Bosskampf
+
+**Aufhänger:** „Hardcore bekommt neue Erfolge – und fünf davon musst du allein gegen Bosse packen!“
+
+- Erster Blick auf dem PTR (1.60.2): 12 neue Legacy-Erfolge für den Hardcore-Modus
+- Sieben sind einfache Meilensteine, z. B. Just a Taste, Still Standing, Against the Odds
+- Fünf verlangen einen Solo-Bosskampf vor einem Levellimit: King Bangalash (vor Level 40), Overlord Kilgar (vor 46), Overseer Maltorius (vor 48), Myzrael (vor 48), Spectral Frostwyrm (vor 58)
+- Legacy-Punkte aus Hardcore zählen auch in anderen Rulesets; umgekehrt gibt es keine Hardcore-Punkte für Erfolge aus anderen Modi
+- Hardcore wurde auf der BlizzCon für den späten Winter angekündigt
+
+Quelle: https://www.wowhead.com/forever/news/earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wow-forever-384263
+
+---
+
+## 2026-12-17 · Patch · Neue 22-Slot-Tasche: Big Bauble Bag löst die Bottomless Bag ab
+
+**Aufhänger:** „Taschenplatz-Alarm: Es gibt eine neue größte Tasche – 22 Slots!“
+
+- Big Bauble Bag (22 Slots) ist jetzt die größte Tasche in WoW Forever, vorher: Bottomless Bag (20 Slots)
+- Belohnung der Quest „The Wild King Must Die“
+- Dafür muss der Wild King fallen, der 13. Boss in Hyjal Summit
+- Der Boss wurde schon einmal abgeschwächt und könnte weitere Nerfs bekommen
+- Wer die Quest vor dem Hotfix erledigt hat, bekommt die Tasche beim Lost-and-Found-Händler in Booty Bay
+
+Quelle: https://www.wowhead.com/forever/news/new-22-slot-bag-available-in-wow-forever-384267
 
 ---
 
