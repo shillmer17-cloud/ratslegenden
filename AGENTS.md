@@ -8,3 +8,14 @@ Arbeitsregeln für KI-Assistenten (Claude, OpenAI Codex) in diesem Repository.
 - `scripts/abgleich.mjs` läuft alle 30 Minuten automatisch (Windows-Aufgabe) und committet/pusht nur `data/news.json`, `DREHLISTE.md`, `img/videos`, `data/youtube.json`, `img/youtube`.
 - Zuordnung Reel → Meldung über die Quelle nur bei „freien“ Meldungen (ohne Video, keinem anderen Reel zugeordnet) – Blizzard-Hotfix-Sammelartikel teilen sich eine Artikelnummer.
 - Nach Änderungen: `node scripts/check-news.mjs` muss „OK“ melden.
+
+## Links aus dem Chat als Referenz
+
+- Schickt die Streamerin im Chat einen Link (z. B. YouTube), wird er abgerufen (Titel, Kanal, Beschreibung,
+  Vorschaubild) und als Referenz für das genannte Video-Projekt verwendet. Nicht nur abspeichern, sondern
+  den Inhalt wirklich ansehen. Ist der Link nicht erreichbar, das sagen statt zu raten.
+- Referenzen werden hier festgehalten:
+
+| Projekt | Referenz-Link | Eingetragen |
+|---|---|---|
+| Pfister-Video | https://youtu.be/xD5V64k2-14 | 2026-12-17 |
