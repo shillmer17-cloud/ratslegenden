@@ -19,3 +19,4 @@ Arbeitsregeln für KI-Assistenten (Claude, OpenAI Codex) in diesem Repository.
 | Projekt | Referenz-Link | Inhalt | Eingetragen |
 |---|---|---|---|
 | Pfister-Video | https://youtu.be/xD5V64k2-14 | „Die BESTE Raid-Klasse in WoW Forever hat KAUM JEMAND erwartet“ von Petrit Menethil (@petritwarcraftde) | 2026-12-17 |
+| Pfister-Video | https://youtu.be/q3SUwyM_Fw0 | „10 Dinge, die ich gerne FRÜHER gewusst hätte in WoW Forever“ von der gewiefte Goblin (@dergewieftegoblin) | 2026-12-17 |
