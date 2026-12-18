@@ -9,21 +9,6 @@ Stand: 2026-12-18
 
 ---
 
-## 2026-12-18 · Patch · Hotfix 17. Dezember: Doppelte Kräuter-Ausbeute, Nythus-Änderung zurückgenommen
-
-**Aufhänger:** „Kräuter-Sammler aufgepasst: Ab sofort gibt es doppelt so viel pro Pflanze – und vielleicht sogar eine Black Lotus obendrauf!“
-
-- Kräuter: im Schnitt 100 % mehr pro Pflanze (ohne seltene sowie zonen- oder questgebundene Ressourcen); hochstufige Kräuter geben mit 1–3 % Chance 1 zusätzliche Black Lotus
-- Gegner, die Essen oder Tränke droppen: Mana-Tränke doppelt so oft, Essen etwas seltener
-- Hyjal Summit: Die Schadensänderung bei Nythus von gestern ist komplett zurückgenommen; beim Wild King war „60 % weniger Leben“ ein Tippfehler, gemeint waren 40 %
-- Barrow Deeps: Gestorbene Spieler können als Geist beim Fallen Warden nahe dem Winterspring-Eingang zum Hyjal-Eingang teleportieren
-- Feast of Winter's Veil: Red und Green Winter Hat sind jetzt Kosmetik und für alle Klassen tragbar
-- Venomhide Ravasaur braucht kein Raptor Riding mehr, Zauberzeit 3 Sekunden
-
-Quelle: https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026
-
----
-
 ## 2026-12-17 · Forever · Hardcore: 12 neue Legacy-Erfolge, fünf davon als Solo-Bosskampf
 
 **Aufhänger:** „Hardcore bekommt neue Erfolge – und fünf davon musst du allein gegen Bosse packen!“
