@@ -9,6 +9,21 @@ Stand: 2026-12-19
 
 ---
 
+## 2026-12-19 · Forever · Brief vom WoW-Forever-Team: Schluss mit dem Dauer-Umbau
+
+**Aufhänger:** „Blizzard schreibt uns einen Brief – und verspricht: Ab jetzt wird weniger geschraubt!“
+
+- Forenbrief von Kaivax im Namen des WoW-Forever-Teams (US- und EU-Forum, 18./19. Dezember)
+- In den letzten Tagen und Wochen gab es viele große Änderungen, weil mit den neuen Inhalten viele neue Daten reinkamen
+- Die hohe Menge und Häufigkeit der Änderungen aus dem letzten Monat soll nicht so weitergehen
+- Das schnelle Nachjustieren war laut Team Absicht, solange die meisten Spieler noch leveln und Ausrüstung sammeln
+- Im neuen Jahr will das Team mehr über kommende Inhalte, Systeme und weitere Themen erzählen (keine Termine genannt)
+- Reaktionen im Forum gemischt: Dank für die Info, aber auch Kritik an Klassenbalance (z. B. Magier) und Skepsis wegen früherer Versprechen
+
+Quelle: https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660
+
+---
+
 ## 2026-12-19 · Patch · Hotfix 18. Dezember: Gratis-Reitskill für Paladine und Hexenmeister
 
 **Aufhänger:** „Kein Reitskill nach der Level-40-Quest? Der Hotfix schenkt ihn dir!“
