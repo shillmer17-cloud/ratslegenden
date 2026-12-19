@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "fTowwq4tV-s",
+      "title": "WoW Forever Gold Guide Deutsch: 100 Gold fürs Reiten ohne Farmen",
+      "date": "2026-12-19"
+    },
+    {
       "id": "P1mPP9fgMUY",
       "title": "WoW Forever Priester Guide Deutsch: Mana leer? Diese 5 Fehler sind schuld",
       "date": "2026-12-16"
@@ -24,14 +29,14 @@
       "id": "yumG6gBVYKo",
       "title": "WoW Forever: Nur 1–2 Stunden am Tag? So levelst du trotzdem schnell",
       "date": "2026-12-06"
-    },
-    {
-      "id": "2k8yCTKNJp8",
-      "title": "WoW Forever: Raids öffnen, Gegner hauen härter zu – das hast du diese Woche verpasst",
-      "date": "2026-12-04"
     }
   ],
   "shorts": [
+    {
+      "id": "ymBYBGUBHEo",
+      "title": "WoW Forever: Paladin und Hexer – Reiten jetzt gratis",
+      "date": "2026-12-19"
+    },
     {
       "id": "dL7pZyJyAR0",
       "title": "WoW Forever: Größte Tasche im Spiel – 22 Plätze",
@@ -55,11 +60,6 @@
     {
       "id": "heBBEvlRCao",
       "title": "WoW Forever: Ein Addon statt zehn? OneForAll",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "Y2fAbB4_GBM",
-      "title": "WoW Forever: Raidbeute endlich besser? Hotfix für Magier",
       "date": "2026-12-15"
     }
   ]
