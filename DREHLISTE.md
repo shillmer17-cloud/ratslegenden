@@ -5,7 +5,22 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-18
+Stand: 2026-12-19
+
+---
+
+## 2026-12-19 · Patch · Hotfix 18. Dezember: Gratis-Reitskill für Paladine und Hexenmeister
+
+**Aufhänger:** „Kein Reitskill nach der Level-40-Quest? Der Hotfix schenkt ihn dir!“
+
+- Paladine und Hexenmeister ohne Apprentice Riding bekommen ihn gratis bei bestimmten NPCs, z. B. Zevrost (Horde-Hexenmeister, Orgrimmar) und Danitha Morr (Forsaken-Paladine, Bandarion Keep)
+- Camping-Buffs gehen nicht mehr verloren, wenn ein ähnlicher Buff aktiv ist; sie ruhen nur, bis der andere Buff endet
+- Krieger: Iron Will reduziert Furcht und Betäubung wieder korrekt
+- Maraudon: Shadowshard Fragments droppen für alle Gruppenmitglieder
+- Barrow Deeps: kein Festhängen im Kampf mehr im Seat of the Raven, Cache of the Wardens ist für alle Beteiligten lootbar
+- Powderfuse Port: Winter Wonderform funktioniert wieder
+
+Quelle: https://www.wowhead.com/forever/news/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes-384307
 
 ---
 
