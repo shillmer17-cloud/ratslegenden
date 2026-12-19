@@ -53,20 +53,6 @@ Quelle: https://www.wowhead.com/forever/news/earn-12-legacy-points-from-upcoming
 
 ---
 
-## 2026-12-17 · Patch · Neue 22-Slot-Tasche: Big Bauble Bag löst die Bottomless Bag ab
-
-**Aufhänger:** „Taschenplatz-Alarm: Es gibt eine neue größte Tasche – 22 Slots!“
-
-- Big Bauble Bag (22 Slots) ist jetzt die größte Tasche in WoW Forever, vorher: Bottomless Bag (20 Slots)
-- Belohnung der Quest „The Wild King Must Die“
-- Dafür muss der Wild King fallen, der 13. Boss in Hyjal Summit
-- Der Boss wurde schon einmal abgeschwächt und könnte weitere Nerfs bekommen
-- Wer die Quest vor dem Hotfix erledigt hat, bekommt die Tasche beim Lost-and-Found-Händler in Booty Bay
-
-Quelle: https://www.wowhead.com/forever/news/new-22-slot-bag-available-in-wow-forever-384267
-
----
-
 ## 2026-12-16 · Forever · Blizzard gibt zu: Neue Raids zu schwer – fast alle Bosse werden abgeschwächt
 
 **Aufhänger:** „Blizzard sagt es selbst: Die neuen Raids waren zu hart – jetzt wird nachgeholfen!“
