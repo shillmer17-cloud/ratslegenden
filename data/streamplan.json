@@ -1,7 +1,10 @@
 {
-  "woche_ab": "2026-12-14",
-  "woche_bis": "2026-12-20",
+  "woche_ab": "2026-12-21",
+  "woche_bis": "2026-12-27",
   "tage": {
+    "0": {
+      "off": true
+    },
     "1": {
       "off": true
     },
@@ -18,9 +21,6 @@
       "off": true
     },
     "6": {
-      "off": true
-    },
-    "0": {
       "off": true
     }
   }
