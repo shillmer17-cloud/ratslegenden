@@ -5,9 +5,34 @@ Der News-Bot ergänzt diese Liste jeden Morgen. Sobald ein Video online ist, den
 im Feld `"video"` eintragen (oder Claude Bescheid sagen) – dann zeigt die Website „Zum Video“ und die
 Meldung verschwindet beim nächsten Lauf von dieser Liste.
 
-Stand: 2026-12-20
+Stand: 2026-12-22
 
 ---
+
+## 2026-12-22 · Patch · Magier-Buffs kommen mit dem Reset – Frost geht leer aus
+
+**Aufhänger:** „Magier, heute ist euer Tag – naja, fast: Frost schaut in die Röhre!“
+
+- Buffs kommen mit der wöchentlichen Wartung in jeder Region
+- Mehr Schaden u. a.: Pyroblast +11 %, Fire Blast +9 %, Fireball +13 %, Scorch +12 %
+- Arcane Missiles +13 %, Arcane Blast +14 %, Arcane Wrath +19 %
+- Basiert laut Blizzard auf vorläufigen Daten; weitere Magier-Änderungen im Januar erwartet
+- Frost ist nicht enthalten, Community ist deswegen unzufrieden
+
+Quelle: https://www.wowhead.com/forever/news/mage-buffs-coming-tomorrow-with-weekly-reset-384317
+
+---
+
+## 2026-12-22 · Patch · Hotfix: Auch Magier-Goldfarm im Shaper's Terrace wird abgeschwächt
+
+**Aufhänger:** „Gestern buffen, heute die Goldfarm nerfen – Blizzard gibt und nimmt!“
+
+- Vorher schon: Krol'dok Stronghold per Hotfix entschärft (Gegner bekamen Fernangriffe)
+- Jetzt Shaper's Terrace: Magier sollen dort grob 150 bis 180+ Gold pro Stunde gemacht haben
+- Lashers haben nun Poison Bolt, andere Gegner laut Berichten ebenfalls Fernkampf-Fähigkeiten
+- Community-Kritik: Farmen anderer Klassen (ZF, BH, LBRS, Mara) bleiben unberührt
+
+Quelle: https://wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321
 
 ## 2026-12-19 · Patch · Hotfix 18. Dezember: Gratis-Reitskill für Paladine und Hexenmeister
 
