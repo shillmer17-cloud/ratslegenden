@@ -564,7 +564,7 @@ var SITE_URL = "https://shillmer17-cloud.github.io/ratslegenden/";
 var PLAN = {
   1:{s:"09:00",e:"14:00",label:"9 bis 12 oder 14 Uhr",what:"WoW Forever live"},
   2:{s:"09:00",e:"14:00",label:"9 bis 12 oder 14 Uhr",what:"WoW Forever live"},
-  3:{s:"09:00",e:"14:00",label:"9 bis 12 oder 14 Uhr",what:"WoW Forever live"},
+  3:{s:"09:00",e:"14:00",label:"9 bis 12 oder 14 Uhr",what:"Immer mal was Neues"},
   4:{s:"09:00",e:"14:00",label:"9 bis 12 oder 14 Uhr",what:"WoW Forever live"},
   5:{s:"09:00",e:"14:00",label:"9 bis 12 oder 14 Uhr",what:"WoW Forever live"},
   6:{t:"Pause",off:true}, 0:{t:"Pause",off:true}
@@ -785,7 +785,7 @@ function loadStreamplan(){
     if(t<isoDate(start)||t>w.woche_bis)return;
     [1,2,3,4,5,6,0].forEach(function(d){var x=w.tage[d];if(!x)return;
       if(x.off)PLAN[d]={t:"Kein Stream",off:true};
-      else if(/^\d{1,2}:\d{2}$/.test(x.s)&&/^\d{1,2}:\d{2}$/.test(x.e))PLAN[d]={s:x.s.padStart(5,"0"),e:x.e.padStart(5,"0"),label:hm(x.s)+" bis "+hm(x.e)+" Uhr",what:x.what||"WoW Forever live"};
+      else if(/^\d{1,2}:\d{2}$/.test(x.s)&&/^\d{1,2}:\d{2}$/.test(x.e))PLAN[d]={s:x.s.padStart(5,"0"),e:x.e.padStart(5,"0"),label:hm(x.s)+" bis "+hm(x.e)+" Uhr",what:x.what||(d===3?"Immer mal was Neues":"WoW Forever live")};
     });
     renderPlan();renderStatus();
   }).catch(function(){});
